@@ -1,0 +1,16 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+
+# Deployment artifacts (generated)
+deployment.json
+demo_accounts.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
